@@ -2,7 +2,7 @@
 
 A futuristic AI agent marketplace and orchestration hub — built as a single-file React application. Discover, license, and create AI agents; chat with them live in a sandbox; get AI-powered recommendations; consult a Strategic Advisor; track your activity in an analytics dashboard.
 
-**[Live demo](#)** _(link added after deploy)_
+**[Live demo](https://aethernet-jnzay5o12-keleveras-projects.vercel.app)**
 
 ## Features
 
